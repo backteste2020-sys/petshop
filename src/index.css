@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #00BFA5; /* Mint Accent */
+  --color-primary-hover: #00897B; /* Deep Mint */
+  --color-secondary: #2D3436; /* Dark Charcoal Text */
+  --color-muted: #636E72; /* Muted Text */
+  --color-bg-page: #F5F9F9; /* Clean Background */
+  
+  --shadow-theme: 0 12px 30px rgba(0, 191, 165, 0.08);
+  
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-bg-page);
+    color: var(--color-secondary);
+  }
+}
+
+@keyframes pulse-whatsapp {
+  0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+  70% { transform: scale(1.05); box-shadow: 0 0 0 10px rgba(37, 211, 102, 0); }
+  100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+
+.animate-pulse-whatsapp {
+  animation: pulse-whatsapp 2s infinite;
+}
